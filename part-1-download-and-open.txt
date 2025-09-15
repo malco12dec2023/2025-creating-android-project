@@ -1,0 +1,15 @@
+https://www.youtube.com/playlist?list=PLiVbelyh3y4GqsQpBaFsX9Ub86fqXp7L0
+
+Downloading Source Code and Opening in Android Studio
+
+1. Download Source Code (ZIP).
+1.1. Locate file.
+1.2. Extract file, create multiple copies.
+2. Open in Android Studio.
+2.1. File -- Open.
+2.2. Navigate to created copies.
+3. Internet required, wait for build or sync process to finish.
+4. Run AVD after sync finishes.
+5. Add five (5) empty views activity.
+5.1. Go to: Project -- app -- java -- your.first.folder.name
+--- Activity1.java to Activity5.java
